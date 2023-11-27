@@ -4,9 +4,9 @@
 
 #### Verkefni Dagsins
 - [X] Búa til Use Case Diagrams fyrir **A** Kröfur
-- [ ] Setja upp Hönnunarskjal
-- [ ] Setja upp Github ReadMe Skjal
-- [ ] Notendahópagreiningu
+- [X] Setja upp Hönnunarskjal
+- [X] Setja upp Dagbókina
+- [X] Notendahópagreining
 
 #### Dagslok skýrsla (Hvað gerði hver og einn í dag) ?
 
