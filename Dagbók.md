@@ -24,8 +24,8 @@
 ## Þriðjudagur 28.Nóvember - Dagur 2
 
 #### Verkefni Dagsins
-- [X] Búa til Use Case Diagrams fyrir **A** Kröfur
-- [ ] Setja upp Hönnunarskjal
+- [X] Placeholder File
+- [ ] Placeholder File
 
 #### Dagslok skýrsla (Hvað gerði hver og einn í dag) ?
 
@@ -43,8 +43,8 @@
 ## Miðvikudagur 29.Nóvember - Dagur 3
 
 #### Verkefni Dagsins
-- [X] Búa til Use Case Diagrams fyrir **A** Kröfur
-- [ ] Setja upp Hönnunarskjal
+- [X] Placeholder File
+- [ ] Placeholder File
 
 #### Dagslok skýrsla (Hvað gerði hver og einn í dag) ?
 
@@ -62,8 +62,8 @@
 ## Fimmtudagur 30.Nóvember - Dagur 4
 
 #### Verkefni Dagsins
-- [X] Búa til Use Case Diagrams fyrir **A** Kröfur
-- [ ] Setja upp Hönnunarskjal
+- [X] Placeholder File
+- [ ] Placeholder File
 
 #### Dagslok skýrsla (Hvað gerði hver og einn í dag) ?
 
@@ -81,8 +81,8 @@
 ## Föstudagur 1.Desember - Dagur 5
 
 #### Verkefni Dagsins
-- [X] Búa til Use Case Diagrams fyrir **A** Kröfur
-- [ ] Setja upp Hönnunarskjal
+- [X] Placeholder File
+- [ ] Placeholder File
 
 #### Dagslok skýrsla (Hvað gerði hver og einn í dag) ?
 
