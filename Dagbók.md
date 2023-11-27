@@ -1,0 +1,1 @@
+Eitthvað Varðandi Dagbókina
