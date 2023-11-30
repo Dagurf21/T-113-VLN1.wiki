@@ -19,11 +19,26 @@ Farið verður yfir helstu atriði sem þarf að kunna til að geta leyst verkef
 
 [Hér er linkur á heimasvæði Github](www.github.com)
 * Ýttu á "Sign Up" uppi í hægra horni
-* Sláðu inn netfang og lykilorð* 
+* Sláðu inn netfang og lykilorð.
+* Eftir að hafa stofnað aðganginn færðu tölvupóst á netfanginu sem þú slóst inn.
+* Verifyaðu netfangið þitt samkvæmt upplýsingunum í tölvupóstinum.
+* Nú ert þú kominn með aðgang á Github.com !
 
 ## **Grunnaðgerðir "Cloning", "Commits", "Push" og "Pull"**
+1. **Cloning** -> Cloning eða "klóna" er aðgerð í github sem afritar "project" eða "repo" í tölvuna þína. t.d. ef þú klónar þetta "repository" í tölvuna þína þá ertu kominn með öll skjöl sem eru geymd í "repositoryinu" í tölvuna þína
+<br>
 
+2. **Commits** -> Segjum að þú breytir skjölunum sem þú ert búinn að klóna í tölvuna þína. Að committa er eins og að segja öllum sem eru að vinna í sama "repositoryinu" "Hey! Þessi skjöl eru rétt núna".
+<br>
+
+3. **Push** -> Að Pusha er eins og að vista allar breytingar sem hafa verið gerðar á skjölunum á tölvunni þinni. Þú ert að "Ýta" öllum breytingum yfir á github.
+<br>
+
+4. **Pull** -> Að Pulla er öfugt við að pusha. Þú ert að tosa allar breytingar á skjölunum yfir á þína vél.
+
+<br>
 ## **"Branching" og "Merging"**
+
 
 ## **Branching Strategies**
 
