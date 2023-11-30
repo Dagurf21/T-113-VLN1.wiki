@@ -80,4 +80,7 @@ greet()
 
 
 ## **Algeng vandamál og lausnir**
+* **Merge conflict** <br>
+    **Vandamál** -> Þegar þú og vinnufélagi eru að vinna í sama skjali og reynið að "pusha" á github mun github byrja væla yfir því.
+    **Lausn** -> Opnaðu skjalið sem conflictið er á. Farðu manually yfir allt og veldu hvaða kóði verður ennþá og hvaða vandamál verða eytt út.
 
