@@ -51,6 +51,32 @@ Farið verður yfir helstu atriði sem þarf að kunna til að geta leyst verkef
 
 
 ## **Að leysa árekstra. i.e. "Conflict"**
+Að leysa árekstra eða conflicts getur verið það versta og leiðinlegasta sem hægt er að gera á Github, allavegana ég sjálfu hef lent í miklu basli við þetta. 
+En ekkert mál að leysa þessi vandamál ef maður hefur þekkingu á þessu.
+Fáum dæmi.
+### Þetta er þinn kóði fyrir `greeting.py`
+```
+def greet():
+    print ("Hello, World!")
+
+greet()
+```
+### Þetta er kóði frá vinnufélaga fyrir sama skjal `greeting.py`.
+```
+def greet():
+    print ("Hello there!")
+
+greet()
+```
+
+Github mun segja þér að það er "conflict" á skjölunum því þið báðir hafið verið að vinna í því á sama tíma.
+Til að leysa það þá er best að ræða við vinnufélaga og kannski komist þið að niðustöðunni að skjalið `greeting.py` muni líta svona út.
+```
+def greet():
+    print ("Hello amazing world!")
+
+greet()
+```
 
 
 ## **Algeng vandamál og lausnir**
