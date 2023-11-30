@@ -37,11 +37,21 @@ Farið verður yfir helstu atriði sem þarf að kunna til að geta leyst verkef
 4. **Pull** -> Að Pulla er öfugt við að pusha. Þú ert að tosa allar breytingar á skjölunum yfir á þína vél.
 
 <br>
+
 ## **"Branching" og "Merging"**
 
+1. **Branching** -> Á github eru hlutir sem heita "Branches" eða á íslensku greinar. Greinar eru einfaldlega "workspaces" þannig hægt er að hafa mörg "workspaces" á einum stað í einu projecti/Repository.
+<br>
+
+2. **Merging** -> Merging er að taka t.d. 2 greinar og sameina þær.
+<br>
 
 ## **Branching Strategies**
+1. Þetta er líkt því að vera með plan hvernig þú og teimið þitt munu vinna á öðruvísi hlutum í verkefni eða "Projecti" án þess að "stíga á tærnar" hjá hvort öðrum. snýst um það að plana hver gerir hvað.
+
 
 ## **Að leysa árekstra. i.e. "Conflict"**
 
+
 ## **Algeng vandamál og lausnir**
+
